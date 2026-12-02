@@ -1,0 +1,7 @@
+# Xcode user and build outputs
+.DS_Store
+DerivedData/
+.build/
+xcuserdata/
+*.xcuserstate
+*.xcresult
